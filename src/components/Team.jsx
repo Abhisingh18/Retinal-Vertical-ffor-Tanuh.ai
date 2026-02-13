@@ -164,7 +164,7 @@ const Team = () => {
                 >
                     <div className="flex items-center gap-4 mb-10 px-4">
                         <div className="h-px flex-grow bg-gradient-to-r from-transparent via-teal-200 to-transparent"></div>
-                        <span className="text-sm font-bold text-teal-800 uppercase tracking-widest bg-teal-50 px-4 py-1 rounded-full border border-teal-100">Core Team</span>
+                        <span className="text-sm font-bold text-teal-800 uppercase tracking-widest bg-teal-50 px-4 py-1 rounded-full border border-teal-100">Team</span>
                         <div className="h-px flex-grow bg-gradient-to-r from-transparent via-teal-200 to-transparent"></div>
                     </div>
 
@@ -182,7 +182,7 @@ const Team = () => {
                     viewport={{ once: true }}
                     className="mt-24 text-center bg-white/60 backdrop-blur-xl rounded-3xl p-12 border border-white/50 shadow-sm mx-auto max-w-4xl"
                 >
-                    <h3 className="text-lg font-semibold text-gray-400 uppercase tracking-widest mb-10">Trusted & Supported By</h3>
+                    <h3 className="text-lg font-semibold text-gray-400 uppercase tracking-widest mb-10">Partners & Collaborators</h3>
                     <div className="flex flex-wrap justify-center items-center gap-16 grayscale hover:grayscale-0 transition-all duration-700">
                         {/* Partner Logos */}
                         <div className="h-24 md:h-32 opacity-60 hover:opacity-100 transition-opacity duration-300">
